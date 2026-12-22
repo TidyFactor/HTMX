@@ -1,5 +1,7 @@
 # Memory: architecture (HTMX Layout & Vendoring Rules)
 
+<!-- last-verified: 2026-12-22 -->
+
 Directory structure and event lifecycle rules for HTMX hypermedia apps.
 
 ---

@@ -1,5 +1,7 @@
 # Memory: quality-bar (HTMX Anti-Slop & Hypermedia Quality Gate)
 
+<!-- last-verified: 2026-12-22 -->
+
 Enforces hypermedia purity, zero JSON client re-rendering, local asset vendoring, and graceful degradation.
 
 ---
